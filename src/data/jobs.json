@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "company": "Eazycoin",
+    "logo": "photosnap.svg",
+    "new": true,
+    "featured": true,
+    "position": "Full Stack Developer",
+    "postedAt": "1 day ago",
+    "contract": "Part Time",
+    "location": "USA only",
+    "role": "Frontend",
+    "level": "Midweight",
+    "languages": ["JavaScript", "Python"],
+    "tools": ["React", "Node.js"],
+    "description": "Eazycoin is looking for a Midweight Full Stack Developer to help build and improve our digital payment platform. You’ll work on both frontend and backend features, collaborate with designers, and ensure smooth user experiences. You should be comfortable working in a fast-paced environment and writing clean, maintainable code."
+  },
+  {
+    "id": 2,
+    "company": "Vist",
+    "logo": "manage.svg",
+    "new": true,
+    "featured": true,
+    "position": "Backend Developer",
+    "postedAt": "2 days ago",
+    "contract": "Full Time",
+    "location": "Remote",
+    "role": "Backend",
+    "level": "Senior",
+    "languages": ["Ruby"],
+    "tools": ["Rails", "PostgreSQL"],
+    "description": "Vist is searching for a Senior Backend Developer to design and maintain large-scale backend systems. You’ll work with databases, APIs, and infrastructure to support our global customer platform. This role requires deep knowledge of Ruby on Rails and strong problem-solving skills."
+  },
+  {
+    "id": 3,
+    "company": "ODIN",
+    "logo": "account.svg",
+    "new": false,
+    "featured": false,
+    "position": "Junior Frontend Developer",
+    "postedAt": "1 week ago",
+    "contract": "Part Time",
+    "location": "Canada",
+    "role": "Frontend",
+    "level": "Junior",
+    "languages": ["JavaScript"],
+    "tools": ["React", "Sass"],
+    "description": "ODIN is hiring a Junior Frontend Developer to assist in building responsive, user-friendly web interfaces. You’ll work closely with senior developers and learn modern frontend workflows. This is a great opportunity if you’re looking to grow your React and CSS skills in a supportive environment."
+  }
+]

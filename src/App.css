@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+
+.btn-bottom{
+  position: relative;
+  bottom:1.9em;
+}

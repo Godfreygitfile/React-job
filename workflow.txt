@@ -1,0 +1,151 @@
+
+
+# ✅ Job Finder App – Functional Roadmap
+
+## 🔹 1. Employers
+
+* **Post Jobs**
+
+  * Employer fills out a job form with:
+
+    * Title
+    * Company
+    * Job Type (Full-time, Part-time, Remote, Onsite, Hybrid)
+    * Skills Required (React, HTML, CSS, etc.)
+    * Experience Level (Junior, Senior)
+    * Location
+    * Salary Range
+    * Description
+    * Mark as *New* or *Featured*
+
+* **Manage Jobs**
+
+  * Edit existing jobs
+  * Delete jobs
+  * Close a job (mark as inactive)
+
+---
+
+## 🔹 2. Job Listings (Frontend Display)
+
+* Show jobs in **JobCard** component (like your screenshot).
+* Each card contains:
+
+  * Logo + Company name
+  * Job title
+  * Posted time
+  * Tags (role, skills, level, type, location)
+* Pagination or infinite scroll (optional).
+
+---
+
+## 🔹 3. Filters & Search
+
+* **Filter by tags**:
+
+  * Role → (Frontend, Backend, Fullstack)
+  * Level → (Junior, Senior)
+  * Skills → (React, HTML, CSS, JavaScript)
+  * Job Type → (Full-time, Part-time, Remote, Onsite)
+  * Location
+* **Search Bar**
+
+  * Search by keyword, company name, or role.
+* **Sorting**
+
+  * Newest jobs first
+  * Featured jobs first
+
+---
+
+## 🔹 4. Job Posting (Form Component)
+
+* **Employer Job Form** (`JobForm` component)
+* Validations (title required, salary must be numeric, etc.)
+* Save new job → updates `jobs` state (or backend DB later).
+
+---
+
+## 🔹 5. State & Filtering Logic
+
+* **Local State First**
+
+  * Store all jobs in `useState` (or `useReducer` if filtering gets complex).
+* **Filtering Flow**
+
+  * User clicks a tag → filters job list.
+  * User types in search bar → filters in real time.
+  * User sorts by "Newest" → jobs reorder.
+
+---
+
+## 🔹 6. Responsive UI
+
+* **Navbar** collapses into a hamburger menu on mobile.
+* **Search bar** moves below nav items on small screens.
+* **Job cards** stack vertically on mobile.
+* Tailwind grid & flex utilities for responsiveness.
+
+---
+
+# 🔹 Tech Roadmap
+
+## 🔸 Frontend (React + TailwindCSS)
+
+* Components:
+
+  * `Navbar`
+  * `JobCard`
+  * `JobList`
+  * `SearchBar`
+  * `FilterPanel`
+  * `JobForm`
+
+* State Management:
+
+  * Small → `useState` / `useReducer`
+  * Bigger app → Redux or Zustand
+
+* Routing: `react-router-dom`
+
+  * `/` → Job Listings
+  * `/post-job` → Job Form
+  * `/jobs/:id` → Single Job Details
+
+---
+
+## 🔸 Backend (Next Phase)
+
+* **Option 1:** Node.js + Express + MongoDB/Postgres
+
+* **Option 2:** Firebase / Supabase (quicker setup)
+
+* Store:
+
+  * `jobs` (title, company, tags, status)
+  * `users` (employer/job seeker profiles)
+  * `applications` (links between jobs & seekers)
+
+* **Auth:** Role-based (Employer, Seeker, Admin)
+
+---
+
+
+---
+
+//Once a user type on the search button the card list will be filtered.... based on the criteria..
+  so since the search is on the navbar how do i link them up.......
+
+
+  
+
+....🔹 5. Job Details Page (React Router)
+
+When you click a job card → open a full description page.
+
+
+click and full description.....
+
+
+
+
